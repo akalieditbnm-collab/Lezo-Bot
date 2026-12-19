@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <PlatformTarget>x86</PlatformTarget>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <AssemblyName>LezoHub</AssemblyName>
+    <RootNamespace>LezoHub</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="AntdUI" Version="2.3.12" />
+  </ItemGroup>
+</Project>

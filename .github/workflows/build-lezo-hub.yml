@@ -1,0 +1,38 @@
+name: Build Lezo Hub
+
+on:
+  push:
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  windows-x86:
+    name: Build Windows x86 app
+    runs-on: windows-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Set up .NET 8
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+
+      - name: Restore dependencies
+        run: dotnet restore src/LezoHub/LezoHub.csproj --runtime win-x86
+
+      - name: Publish Windows x86 build
+        run: dotnet publish src/LezoHub/LezoHub.csproj --configuration Release --runtime win-x86 --self-contained false --no-restore --output artifacts/LezoHub
+
+      - name: Upload build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: lezo-hub-win-x86
+          path: artifacts/LezoHub/
+          if-no-files-found: error
+          retention-days: 14
