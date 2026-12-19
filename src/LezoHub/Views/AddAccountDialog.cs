@@ -2,7 +2,6 @@ using System;
 using System.Drawing;
 using System.IO;
 using System.Windows.Forms;
-using AntdUI;
 using LezoHub.Models;
 
 namespace LezoHub.Views;
@@ -49,7 +48,7 @@ internal sealed class AddAccountDialog : Form
             Text = "Browse…",
             Location = new Point(442, 144),
             Size = new Size(92, 34),
-            Type = TTypeMini.Default
+            Type = AntdUI.TTypeMini.Default
         };
         browse.Click += (_, _) => BrowseExecutable();
         Controls.Add(browse);
@@ -68,7 +67,7 @@ internal sealed class AddAccountDialog : Form
             Text = "Add account",
             Location = new Point(438, 340),
             Size = new Size(96, 32),
-            Type = TTypeMini.Primary
+            Type = AntdUI.TTypeMini.Primary
         };
         save.Click += (_, _) => SaveAccount();
         Controls.Add(cancel);

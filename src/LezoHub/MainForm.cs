@@ -3,7 +3,6 @@ using System.Collections.Generic;
 using System.Drawing;
 using System.Linq;
 using System.Windows.Forms;
-using AntdUI;
 using LezoHub.Models;
 using LezoHub.Services;
 using LezoHub.Views;
@@ -78,7 +77,7 @@ internal sealed class MainForm : Form
         var addButton = new AntdUI.Button
         {
             Text = "＋  Add account",
-            Type = TTypeMini.Primary,
+            Type = AntdUI.TTypeMini.Primary,
             Size = new Size(148, 38),
             Anchor = AnchorStyles.Top | AnchorStyles.Right
         };

@@ -3,7 +3,6 @@ using System.Diagnostics;
 using System.Drawing;
 using System.IO;
 using System.Windows.Forms;
-using AntdUI;
 using LezoHub.Interop;
 using LezoHub.Models;
 
@@ -74,7 +73,7 @@ internal sealed class BotSessionView : UserControl
         _status.Size = new Size(170, 26);
 
         _start.Text = "Launch bot";
-        _start.Type = TTypeMini.Primary;
+        _start.Type = AntdUI.TTypeMini.Primary;
         _start.Size = new Size(118, 36);
         _start.Anchor = AnchorStyles.Top | AnchorStyles.Right;
         _start.Location = new Point(806, 16);
